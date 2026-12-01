@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>THE GREENHOUSE — GREYMAW v7b</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23d4a017'/%3E%3C/svg%3E">
+<style>
+  html, body { margin: 0; padding: 0; overflow: hidden; background: #070d24; }
+  #game { display: block; width: 1280px; height: 800px; }
+  #flash {
+    position: absolute; left: 50%; top: 380px; transform: translateX(-50%);
+    font: bold 28px Georgia, 'Times New Roman', serif; color: #ffd76a;
+    text-shadow: 0 2px 8px #000; opacity: 0; pointer-events: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800"></canvas>
+<div id="flash"></div>
+<script src="sim.js"></script>
+<script src="world.js"></script>
+<script src="render.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
